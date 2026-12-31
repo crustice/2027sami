@@ -1,6 +1,6 @@
 /* =========================================================
-   THE MIDNIGHT POSTCARD · 2026 → 2027
-   Local MP3 Backsound Toggle (SFX stays always active)
+   a little book for sami · 2026 → 2027
+   local mp3 backsound toggle (sfx stays always active)
    ========================================================= */
 
 (() => {
@@ -90,10 +90,10 @@
       if (!bgMusic) return;
       bgMusic.play().then(() => {
         this.bgmOn = true;
-        muteIcon.textContent = '♪ ON';
+        muteIcon.textContent = '♪ on';
       }).catch(() => {
         this.bgmOn = false;
-        muteIcon.textContent = '♪ OFF';
+        muteIcon.textContent = '♪ off';
       });
     }
 
@@ -104,14 +104,14 @@
       if (this.bgmOn && !bgMusic.paused) {
         bgMusic.pause();
         this.bgmOn = false;
-        muteIcon.textContent = '♪ OFF';
+        muteIcon.textContent = '♪ off';
       } else {
         bgMusic.play().then(() => {
           this.bgmOn = true;
-          muteIcon.textContent = '♪ ON';
+          muteIcon.textContent = '♪ on';
         }).catch(() => {
           this.bgmOn = false;
-          muteIcon.textContent = '♪ OFF';
+          muteIcon.textContent = '♪ off';
         });
       }
     }

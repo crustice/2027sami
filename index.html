@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Midnight Postcard</title>
+  <title>a little book for sami</title>
 
   <!-- Google Fonts: Codystar & Doto (dot-matrix / firework dots), Cormorant Garamond, Playfair Display, Lora, DM Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,24 +17,24 @@
   <audio id="bg-music" src="lagu.mp3" loop preload="auto"></audio>
 
   <!-- Persistent Minimal Controls -->
-  <div class="ui-controls" aria-label="Controls">
-    <button id="btn-mute" class="control-btn" type="button" aria-label="Toggle Background Music" title="Toggle Background Music">
-      <span id="mute-icon">♪ OFF</span>
+  <div class="ui-controls" aria-label="controls">
+    <button id="btn-mute" class="control-btn" type="button" aria-label="toggle background music" title="toggle background music">
+      <span id="mute-icon">♪ off</span>
     </button>
-    <button id="btn-skip" class="control-btn" type="button">SKIP INTRO</button>
+    <button id="btn-skip" class="control-btn" type="button">skip intro</button>
   </div>
 
   <!-- Intro Gate -->
-  <section id="scene-start" class="scene active" aria-label="Welcome">
+  <section id="scene-start" class="scene active" aria-label="welcome">
     <div class="start-content">
-      <p class="eyebrow">NEW YEAR LETTER</p>
-      <h1 class="start-title">The Midnight Postcard</h1>
-      <button id="btn-begin" class="primary-btn" type="button">ENTER THE MIDNIGHT</button>
+      <p class="eyebrow" style="text-transform: none;">happy new year, my love. i’m grateful that i get to welcome another year with you in my life.</p>
+      <h1 class="start-title">to my favorite person, sami.</h1>
+      <button id="btn-begin" class="primary-btn" type="button" style="text-transform: none;">a little surprise for you.</button>
     </div>
   </section>
 
   <!-- SCENE ONE: THE MIDNIGHT -->
-  <section id="scene-one" class="scene" aria-label="The Midnight">
+  <section id="scene-one" class="scene" aria-label="the midnight">
     <!-- Subtle Stars -->
     <div class="stars-layer" id="stars-layer" aria-hidden="true"></div>
 
@@ -219,11 +219,11 @@
   </section>
 
   <!-- SCENE TWO: THE POST OFFICE (Direct pop-up, centered) -->
-  <section id="scene-two" class="scene" aria-label="The Post Office">
+  <section id="scene-two" class="scene" aria-label="the post office">
     <div class="postoffice-layout">
       <div class="postoffice-header" id="postoffice-header">
-        <p class="eyebrow">THE MIDNIGHT POST</p>
-        <p class="postoffice-sub">“One message has arrived.”</p>
+        <p class="eyebrow" style="text-transform: none;">a little book for sami</p>
+        <p class="postoffice-sub">“one message has arrived.”</p>
       </div>
 
       <div class="postbox-stage">
@@ -231,8 +231,8 @@
         <div class="extract-card" id="extract-card" aria-hidden="true">
           <div class="extract-card-inner">
             <div class="extract-mini-header">
-              <span>POSTCARD</span>
-              <span>01 JAN</span>
+              <span>postcard</span>
+              <span>01 jan</span>
             </div>
             <div class="extract-mini-line"></div>
             <div class="extract-mini-line short"></div>
@@ -265,72 +265,76 @@
   </section>
 
   <!-- SCENE THREE: THE POSTCARD LETTER -->
-  <section id="scene-three" class="scene" aria-label="The Postcard Letter">
+  <section id="scene-three" class="scene" aria-label="the postcard letter">
     <div class="postcard-scene-wrap">
       <div class="postcard-perspective" id="postcard-perspective">
-        <div class="postcard-card" id="postcard-card" role="button" tabindex="0" aria-label="Turn postcard to read your letter" aria-pressed="false">
+        <div class="postcard-card" id="postcard-card" role="button" tabindex="0" aria-label="turn postcard to read your letter" aria-pressed="false">
           <!-- FRONT FACE -->
           <div class="postcard-face postcard-front">
             <div class="pc-top-row">
-              <span class="pc-label">POSTCARD</span>
+              <span class="pc-label">postcard</span>
               <div class="pc-stamp" aria-hidden="true">
-                <span class="stamp-date">01 JAN</span>
+                <span class="stamp-date">01 jan</span>
                 <span class="stamp-year">2027</span>
               </div>
             </div>
 
             <div class="pc-front-center">
-              <p class="pc-eyebrow-small">THE MIDNIGHT POST</p>
-              <h2 class="pc-heading">A NEW CHAPTER</h2>
+              <p class="pc-eyebrow-small">a little book for sami</p>
+              <h2 class="pc-heading" style="font-size: clamp(19px, 4.4vw, 24px); line-height: 1.45; letter-spacing: 0.4px;">another year, another chapter, and more beautiful memories waiting for us.</h2>
               <div class="pc-divider"></div>
-              <span class="pc-serial">NO. 001</span>
+              <span class="pc-serial">no. 001</span>
             </div>
 
             <div class="pc-front-footer">
-              <p class="pc-hint">Turn this postcard to read your letter.</p>
+              <p class="pc-hint">turn this postcard to read your letter.</p>
             </div>
           </div>
 
           <!-- BACK FACE (THE LETTER - Scrollable with NO visible scrollbar) -->
-          <div class="postcard-face postcard-back" aria-label="Letter content">
+          <div class="postcard-face postcard-back" aria-label="letter content">
             <div class="pc-back-top">
-              <span class="pc-label">POSTCARD</span>
+              <span class="pc-label">postcard</span>
               <div class="pc-stamp pc-stamp-back" aria-hidden="true">
-                <span class="stamp-date">STAMP</span>
+                <span class="stamp-date">stamp</span>
                 <span class="stamp-year">2027</span>
               </div>
             </div>
 
             <div class="letter-content-area" id="letter-scroll">
               <div class="letter-body" id="letter-body">
-                <h3 class="letter-salutation">Dear You,</h3>
+                <h3 class="letter-salutation">dear sami,</h3>
 
                 <p>
-                  As another year begins, I wanted to leave you a little message—something quiet to hold onto after the countdown fades and the night settles back into stillness.
+                  i have so many plans for 2027, and i’m determined to make them happen. i will get my belgian au pair visa approved, and june will be the month i finally make it to europe. i’ll experience new things, explore beautiful places, and become more independent.
                 </p>
 
                 <p>
-                  Looking back on everything that brought us to this moment, there were days that felt effortless and others that asked a little more patience than we expected. Thank you for being here through all of it, in the small routines and the unforgettable nights alike.
+                  and one of the things i’m determined to do is finally meet you in person. we’ll have our first date, travel together, explore new places, take silly pictures, and make memories we’ve been waiting so long for. i believe in myself, and i believe we can make it happen.
                 </p>
 
                 <p>
-                  I hope 2027 brings you calm mornings, unexpected laughter, gentle growth, and more beautiful moments worth remembering long after they pass.
+                  for you, i want 2027 to be a year full of growth, success, and happiness. i want to see you achieve your goals, discover new opportunities, and become even prouder of yourself.
                 </p>
 
                 <p>
-                  Whenever things feel busy or loud, I hope you always find a quiet corner to breathe, pause, and remember how far you have come.
+                  and for us, we’ll keep growing together, supporting each other’s dreams, and making more beautiful memories.
+                </p>
+
+                <p>
+                  2027 is our year, sami. not just a year of wishing, but a year of making things happen. ❤️
                 </p>
 
                 <div class="letter-signature">
-                  <p>With love,</p>
-                  <p class="signature-name">Bellinaa</p>
+                  <p>with all my love, elysia.</p>
+                  <p class="signature-name"></p>
                 </div>
               </div>
             </div>
 
             <div class="pc-back-footer">
-              <span class="pc-written-date">WRITTEN ON THE FIRST DAY OF 2027</span>
-              <button id="btn-flip-back" class="flip-back-btn" type="button">TURN BACK</button>
+              <span class="pc-written-date" style="font-size: 8.5px; letter-spacing: 0.4px; line-height: 1.4; max-width: 72%;">the first page of 2027, with you in my heart and so many dreams ahead of us.</span>
+              <button id="btn-flip-back" class="flip-back-btn" type="button">turn back</button>
             </div>
           </div>
         </div>
